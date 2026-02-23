@@ -1,0 +1,148 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* PAGE BACKGROUND */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2, #ff6a88);
+  background-size: 300% 300%;
+  animation: bgmove 12s ease infinite;
+  padding: 30px;
+  min-height: 100vh;
+}
+
+/* animated gradient */
+@keyframes bgmove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1300px;
+  margin: auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+}
+
+.container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+h2{
+  color: #667eea;
+}
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+/* CARD */
+.card {
+  background: linear-gradient(180deg, #ffffff, #f9fbff);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* colorful top bar */
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 100%;
+  background: linear-gradient(90deg, #ff6a00, #ffd200, #00dbde);
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 18px 30px rgba(0,0,0,0.18);
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  transition: transform 0.4s ease;
+}
+
+.card:hover img {
+  transform: scale(1.08);
+}
+
+/* TITLE */
+.info h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+/* INFO TEXT */
+.info p {
+  font-size: 13px;
+  margin: 3px 0;
+  color: #222;
+  line-height: 1.35;
+}
+
+/* LABEL COLORS */
+.info p b {
+  color: #6a11cb;
+}
+
+/* PRICE highlight */
+.info p:nth-child(5) {
+  color: #00a86b;
+  font-weight: bold;
+}
+
+/* DESCRIPTION */
+.desc {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #555;
+}
+
+/* BADGE STYLE (optional if you add span.badge) */
+.badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 20px;
+  font-size: 11px;
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  color: white;
+  margin-top: 6px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .container {
+    padding: 18px;
+  }
+
+  .card img {
+    height: 150px;
+  }
+}
+
